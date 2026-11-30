@@ -3327,3 +3327,12 @@ Publisher = Antofágica
     Pages = 169
  Duration = 0m
    Rating = 3
+
+     Date = 2026-11-29
+Publisher = Editora Aleph
+    Title = O planeta dos macacos
+   Author = Pierre Boulle
+   Format = eBook
+    Pages = 245
+ Duration = 0m
+   Rating = 4
