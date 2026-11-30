@@ -12,7 +12,7 @@ COPY create-database.sh .
 RUN chmod +x create-database.sh
 RUN ./create-database.sh estoualer.db
 
-FROM php:8.5.12-apache
+FROM php:8.5.13-apache
 WORKDIR /var/www/html
 
 # use the default production configuration
