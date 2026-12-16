@@ -12649,3 +12649,24 @@ Publisher = Marvel
     Pages = 32
    Issues = 1
 
+     Date = 2026-12-12
+Publisher = Fantagraphics
+    Title = Dementia 21 Vol. 1
+   Format = eBook
+    Pages = 299
+   Issues = 1
+
+     Date = 2026-12-13
+Publisher = Fantagraphics
+    Title = Dementia 21 Vol. 2
+   Format = eBook
+    Pages = 282
+   Issues = 1
+
+     Date = 2026-12-13
+Publisher = Fantagraphics
+    Title = Dracula, Motherf**ker!
+   Format = eBook
+    Pages = 70
+   Issues = 1
+
