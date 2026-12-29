@@ -3336,3 +3336,12 @@ Publisher = Editora Aleph
     Pages = 245
  Duration = 0m
    Rating = 4
+
+     Date = 2026-12-28
+Publisher = Audible Studios
+    Title = Skyward
+   Author = Brandon Sanderson
+   Format = Audiolivro
+    Pages = 0
+ Duration = 15h 28m
+   Rating = 3
