@@ -3345,3 +3345,12 @@ Publisher = Audible Studios
     Pages = 0
  Duration = 15h 28m
    Rating = 3
+
+     Date = 2027-01-02
+Publisher = Record
+    Title = Quando
+   Author = Carla Madeira
+   Format = eBook
+    Pages = 258
+ Duration = 0m
+   Rating = 5
